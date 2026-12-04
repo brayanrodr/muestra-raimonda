@@ -22,10 +22,14 @@ My goals were:
 
 ## Screenshots
 
-<p>
-  <img src="screenshots/raimonda-escritorio.png" alt="Desktop view" width="620">
-  <img src="screenshots/raimonda-celular.jpg" alt="Mobile view" width="200">
-</p>
-<p>
-  <img src="screenshots/raimonda-equipamiento.png" alt="Equipment section" width="620">
-</p>
+### Home page — desktop
+
+<img src="screenshots/raimonda-escritorio.png" alt="Home page on desktop" width="100%">
+
+### Home page — mobile
+
+<img src="screenshots/raimonda-celular.jpg" alt="Home page on mobile" width="280">
+
+### Example of another section: Equipment
+
+<img src="screenshots/raimonda-equipamiento.png" alt="Equipment section" width="100%">
